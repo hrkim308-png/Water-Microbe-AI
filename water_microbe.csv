@@ -1,0 +1,13 @@
+Sample,CFU,Biofilm,Gram,Pathogen,Risk
+W01,20,0,1,0,Low
+W02,45,0,1,0,Low
+W03,75,1,1,0,Medium
+W04,90,1,0,0,Medium
+W05,130,1,0,1,High
+W06,180,1,1,1,High
+W07,35,0,0,0,Low
+W08,105,1,0,1,High
+W09,65,1,1,0,Medium
+W10,155,1,0,1,High
+W11,25,0,1,0,Low
+W12,85,1,0,0,Medium
